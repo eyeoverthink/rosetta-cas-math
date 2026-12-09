@@ -1,19 +1,22 @@
 {
-  "name": "rosetta-cas-math",
-  "version": "1.0.0",
-  "type": "module",
-  "description": "Zero-dependency symbolic algebra, differentiation, log-derivative & polynomial integration, equation solver/verifier with central-difference numerical oracle, 2D plotter, and Ed25519 proof receipts (hardened extraction from rosetta-math.html).",
-  "license": "Apache-2.0",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/eyeoverthink/rosetta-cas-math.git"
-  },
-  "homepage": "https://eyeoverthink.github.io/rosetta-cas-math/",
-  "main": "src/rosetta-cas.js",
-  "scripts": {
-    "test": "node --test test/cas.test.js"
-  },
-  "engines": {
-    "node": ">=20.0.0"
-  }
+    "name":  "@eyeoverthink/rosetta-cas-math",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Zero-dependency symbolic algebra, differentiation, log-derivative \u0026 polynomial integration, equation solver/verifier with central-difference numerical oracle, 2D plotter, and Ed25519 proof receipts (hardened extraction from rosetta-math.html).",
+    "license":  "Apache-2.0",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/eyeoverthink/rosetta-cas-math.git"
+                   },
+    "homepage":  "https://eyeoverthink.github.io/rosetta-cas-math/",
+    "main":  "src/rosetta-cas.js",
+    "scripts":  {
+                    "test":  "node --test test/cas.test.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=20.0.0"
+                },
+    "publishConfig":  {
+                          "access":  "public"
+                      }
 }
